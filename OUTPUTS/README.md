@@ -1,3 +1,7 @@
 # Program outputs
 
-The reference repository includes PNG output captures. This repository focuses on runnable Java source; the original screenshots were not copied. Run each program from the `programs` directory to view its console output. Some exercises accept keyboard input, while others use sample data embedded in the program.
+**Student Name:** Gaganaa Shree Rajesh  
+**USN:** 1WA25CS086  
+**GitHub:** https://github.com/Gaganaashreerajesh/OOPS
+
+See [SAMPLE_OUTPUTS.md](SAMPLE_OUTPUTS.md) for example console runs for all 12 programs. The Java source files and their program logic are kept unchanged. Interactive programs use example keyboard inputs; thread output order may vary between runs.
