@@ -1,5 +1,9 @@
 # Object-Oriented Programming Lab (Java)
 
+**Student Name:** Gaganaa Shree Rajesh  
+**USN:** 1WA25CS086  
+**GitHub Repository:** https://github.com/Gaganaashreerajesh/OOPS
+
 A collection of Java OOP lab exercises, organized by program number and written for independent compilation.
 
 ## Programs
@@ -30,6 +34,6 @@ java PROG1
 
 Replace `PROG1` with the desired program name. Each source file is self-contained and uses no external dependencies. A JDK (17 or later recommended) is required.
 
-## Note
+## Student details in program output
 
-The public reference repository contains several empty source files. The corresponding missing exercises here are completed as original, runnable examples of the indicated OOP concepts. The `OUTPUTS` folder documents this; screenshots are not copied.
+Each program displays the student name, USN, and this repository link when it starts. Sample values and console labels have also been refreshed while keeping the original OOP exercise concepts intact.
