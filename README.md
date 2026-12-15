@@ -34,6 +34,4 @@ java PROG1
 
 Replace `PROG1` with the desired program name. Each source file is self-contained and uses no external dependencies. A JDK (17 or later recommended) is required.
 
-## Student details in program output
-
-Each program displays the student name, USN, and this repository link when it starts. Sample values and console labels have also been refreshed while keeping the original OOP exercise concepts intact.
+See [OUTPUTS/SAMPLE_OUTPUTS.md](OUTPUTS/SAMPLE_OUTPUTS.md) for example console runs.
